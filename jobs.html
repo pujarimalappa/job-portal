@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Find jobs — CareerHub</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-white sticky-top border-bottom">
+        <div class="container"><a class="navbar-brand brand" href="index.html"><span class="brand-mark"><i
+                        class="bi bi-briefcase-fill"></i></span>Career<span>Hub</span></a><button class="navbar-toggler"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto gap-lg-3">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link active" href="jobs.html">Find jobs</a></li>
+                    <li><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    <li><a class="nav-link" href="saved-jobs.html">Saved jobs</a></li>
+                </ul>
+                <div class="d-flex gap-2"><a class="btn btn-outline-primary" href="login.html">Log in</a><a
+                        class="btn btn-primary" href="register.html">Sign up</a></div>
+            </div>
+        </div>
+    </nav>
+    <header class="page-hero">
+        <div class="container"><span class="eyebrow">CAREER OPPORTUNITIES</span>
+            <h1>Find your next opportunity</h1>
+            <p>Search thousands of roles and find the one that fits your goals.</p>
+        </div>
+    </header>
+    <main class="container section-space">
+        <form class="filter-search mb-4" id="jobSearchForm">
+            <div class="row g-2">
+                <div class="col-lg-5"><input class="form-control" id="keywordFilter"
+                        placeholder="Job title, skill or company"></div>
+                <div class="col-lg-4"><input class="form-control" id="locationFilter" placeholder="Location"></div>
+                <div class="col-lg-3"><button class="btn btn-primary w-100">Search jobs</button></div>
+            </div>
+        </form>
+        <div class="row g-4">
+            <aside class="col-lg-3">
+                <div class="filter-card">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5>Filters</h5><button class="btn btn-sm btn-link" id="clearFilters">Clear all</button>
+                    </div><label class="form-label">Job type</label>
+                    <div class="filter-options"><label><input type="checkbox" value="Full-time" class="type-filter">
+                            Full-time</label><label><input type="checkbox" value="Part-time" class="type-filter">
+                            Part-time</label><label><input type="checkbox" value="Internship" class="type-filter">
+                            Internship</label><label><input type="checkbox" value="Contract" class="type-filter">
+                            Contract</label></div>
+                    <hr><label class="form-label">Work mode</label>
+                    <div class="filter-options"><label><input type="checkbox" value="Remote" class="mode-filter">
+                            Remote</label><label><input type="checkbox" value="Hybrid" class="mode-filter">
+                            Hybrid</label><label><input type="checkbox" value="On-site" class="mode-filter">
+                            On-site</label></div>
+                    <hr><label class="form-label" for="experienceFilter">Experience</label><select class="form-select"
+                        id="experienceFilter">
+                        <option value="">Any experience</option>
+                        <option>Fresher</option>
+                        <option>1-2 years</option>
+                        <option>3-5 years</option>
+                    </select>
+                </div>
+            </aside>
+            <section class="col-lg-9">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+                    <p class="mb-0 text-muted" id="resultCount"></p><select class="form-select sort-select"
+                        id="sortJobs">
+                        <option value="recent">Most relevant</option>
+                        <option value="salary">Salary: high to low</option>
+                    </select>
+                </div>
+                <div id="jobsList" class="d-grid gap-3"></div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-3"><a class="brand text-white"
+                href="index.html"><span class="brand-mark"><i
+                        class="bi bi-briefcase-fill"></i></span>Career<span>Hub</span></a><span>© 2026 CareerHub. Demo
+                project for learning purposes.</span>
+            <div><a href="index.html">Home</a><a href="recruiter.html">For employers</a></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/jobs.js"></script>
+</body>
+
+</html>

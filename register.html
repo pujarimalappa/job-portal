@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Create account — CareerHub</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-bg">
+    <nav class="navbar bg-white">
+        <div class="container"><a class="brand" href="index.html"><span class="brand-mark"><i
+                        class="bi bi-briefcase-fill"></i></span>Career<span>Hub</span></a><a href="login.html"
+                class="text-link">Log in</a></div>
+    </nav>
+    <main class="auth-wrap">
+        <form class="auth-card" id="registerForm"><span class="eyebrow">START YOUR JOURNEY</span>
+            <h1>Create your account</h1>
+            <p class="text-muted">A few details are all it takes to get started.</p>
+            <div class="mb-3"><label class="form-label">Full name</label><input class="form-control" id="regName"
+                    required placeholder="Your full name"></div>
+            <div class="mb-3"><label class="form-label">Email address</label><input class="form-control" type="email"
+                    id="regEmail" required placeholder="you@example.com"></div>
+            <div class="mb-3"><label class="form-label">Password</label><input class="form-control" type="password"
+                    id="regPassword" minlength="6" required placeholder="At least 6 characters"></div><button
+                class="btn btn-primary w-100 btn-lg">Create account</button>
+            <div class="demo-note mt-3">Demo only: do not use a real password. No server or secure authentication is
+                connected.</div>
+            <p class="text-center mt-4 mb-0">Already registered? <a href="login.html">Log in</a></p>
+        </form>
+    </main>
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>
